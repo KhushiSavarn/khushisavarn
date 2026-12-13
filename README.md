@@ -13,7 +13,7 @@
 ### About me
 
 <p align="center">
-  <img src="./terminal.svg?v=2" width="900" alt="Terminal typing Khushi's role, work, career log and fun fact" />
+  <img src="./terminal.svg?v=3" width="900" alt="Terminal typing Khushi's role, work, career log and fun fact" />
 </p>
 
 <p align="center">
