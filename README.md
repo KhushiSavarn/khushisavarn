@@ -1,52 +1,60 @@
+<h1 align="center">Hi, I'm Khushi 👋</h1>
 
-
-<!--
-**KhushiSavarn/khushisavarn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h1 align="center">Hi 👋, I'm Khushi</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=khushisavarn&label=Profile%20views&color=0e75b6&style=flat" alt="khushisavarn" /> </p>
-
-<p align="center"> <a href="https://twitter.com/khushi_savarn" target="blank"><img src="https://img.shields.io/twitter/follow/khushi_savarn?logo=twitter&style=for-the-badge" alt="khushi_savarn" /></a> </p>
-
-<img src="./kgif.gif" align="right" alt="profile-gif" height="300px">
-
-- 🌱 I’m currently learning **Full Stack Web Development**
-
-- 👨‍💻 All of my projects are available at [https://github.com/KhushiSavarn](https://github.com/KhushiSavarn)
-
-- 📫 How to reach me **khushisavarn003@gmail.com**
-
-- 📄 Know about my experiences [https://github.com/KhushiSavarn](https://github.com/KhushiSavarn)
-
-- ⚡ Fun fact **I think I am Funny🫠**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/khushi_savarn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="khushi_savarn" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/khushisavarn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khushisavarn" height="30" width="40" /></a>
-<a href="https://fb.com/khushi.savarn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="khushi.savarn" height="30" width="40" /></a>
-<a href="https://instagram.com/t_he_chosenone" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="t_he_chosenone" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/khushi1019" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="khushi1019" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=6E7781&center=true&vCenter=true&width=500&height=30&lines=Turning%20chai%20into%20code%20%E2%98%95;It%20works%20on%20my%20machine%20%F0%9F%A4%B7%E2%80%8D%E2%99%80%EF%B8%8F;404%3A%20serious%20bio%20not%20found" alt="Turning chai into code" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/khushisavarn"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/khushi_savarn"><img src="https://img.shields.io/badge/X-24292F?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:khushisavarn003@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khushisavarn&show_icons=true&locale=en&layout=compact" alt="khushisavarn" /></p>
+### About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=khushisavarn&show_icons=true&locale=en" alt="khushisavarn" /></p>
+<p align="center">
+  <img src="./terminal.svg?v=2" width="900" alt="Terminal typing Khushi's role, work, career log and fun fact" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=khushisavarn&" alt="khushisavarn" /></p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KhushiSavarn&theme=default" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=KhushiSavarn&theme=default" height="165" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2DA44E/KhushiSavarn" width="100%" alt="Khushi's GitHub contribution heatmap" />
+</p>
+
+<p align="center">
+  <img src="./kgif.gif" alt="Coding animation" height="180" />
+</p>
+
+### Tech stack
+
+| Area | Tools |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts&theme=light" height="36" alt="Python, JavaScript, TypeScript" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs,express&theme=light" height="36" alt="Django, Flask, FastAPI, Node.js, Express" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,nextjs&theme=light" height="36" alt="React, Redux, Next.js" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light" height="36" alt="PostgreSQL, MySQL, MongoDB" /> |
+| **Cloud & tools** | <img src="https://skillicons.dev/icons?i=aws,azure,git&theme=light" height="36" alt="AWS, Azure, Git" /> |
+
+### Certifications
+
+| Certification | Issued by | Date |
+|:--|:--|:--|
+| [Odoo 19 Functional](https://media.licdn.com/dms/image/v2/D4D2DAQGPfyk5D4MhSA/profile-treasury-document-images_1920/B4DZ6IULy8K4Ak-/1/1780403454304?e=1798070400&v=beta&t=ziLCtDp85fW563Xdu7W2wJOKiJgUJbbWpUYN3ya5kr8) | Odoo | Jun 2026 |
+| [Odoo 18 Functional](https://media.licdn.com/dms/image/v2/D4D2DAQFRhkDRnWQrlQ/profile-treasury-document-images_1920/B4DZ6ITtaXJcAo-/1/1780403329808?e=1798070400&v=beta&t=g8p6qkhtyoYkWxzuUcNECryGy4k8YWdpasv3eXt37uE) | Odoo | Feb 2026 |
+| [Odoo 17 Functional](https://media.licdn.com/dms/image/v2/D4D2DAQEvkvFOQQPNRQ/profile-treasury-document-images_1920/B4DZwEuBp3KIAw-/1/1769605701420?e=1798070400&v=beta&t=QI_CFd5O2T4N3_RaSb0hUEVH0p7VNSvsAL7jnWbqswk) | Odoo | Apr 2025 |
+
+### Elsewhere
+
+[CodeChef](https://www.codechef.com/users/khushi1019)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khushisavarn&label=Visitors&color=555555&style=flat" alt="Visitor count" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=24292F&height=90&section=footer" width="100%" alt="Animated wave" />
+</p>
