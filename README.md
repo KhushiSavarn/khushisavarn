@@ -1,7 +1,5 @@
-<h1 align="center">Hi, I'm Khushi 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=6E7781&center=true&vCenter=true&width=500&height=30&lines=Turning%20chai%20into%20code%20%E2%98%95;It%20works%20on%20my%20machine%20%F0%9F%A4%B7%E2%80%8D%E2%99%80%EF%B8%8F;404%3A%20serious%20bio%20not%20found" alt="Turning chai into code" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1600&pause=300&color=2DA44E&multiline=true&repeat=false&center=false&width=620&height=110&lines=%3E%20Booting%20Khushi.exe%20...;%3E%20Loading%20chai%20%E2%98%95%20%20%5B%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%5D%20100%25;%3E%20Ready.%20Hi%2C%20I'm%20Khushi%20%F0%9F%91%8B" alt="Booting Khushi.exe, loading chai, ready. Hi, I'm Khushi" />
 </p>
 
 <p align="center">
@@ -10,7 +8,7 @@
   <a href="mailto:khushisavarn003@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### About me
+### `$ whoami --verbose`
 
 <p align="center">
   <img src="./terminal.svg?v=3" width="900" alt="Terminal typing Khushi's role, work, career log and fun fact" />
@@ -22,24 +20,21 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2DA44E/KhushiSavarn" width="100%" alt="Khushi's GitHub contribution heatmap" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhushiSavarn/khushisavarn/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/KhushiSavarn/khushisavarn/output/snake.svg" width="100%" alt="Snake eating Khushi's contribution graph" />
+  </picture>
 </p>
 
 <p align="center">
   <img src="./kgif.gif" alt="Coding animation" height="180" />
 </p>
 
-### Tech stack
+### `$ ls skills/`
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts&theme=light" height="36" alt="Python, JavaScript, TypeScript" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs,express&theme=light" height="36" alt="Django, Flask, FastAPI, Node.js, Express" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,nextjs&theme=light" height="36" alt="React, Redux, Next.js" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light" height="36" alt="PostgreSQL, MySQL, MongoDB" /> |
-| **Cloud & tools** | <img src="https://skillicons.dev/icons?i=aws,azure,git&theme=light" height="36" alt="AWS, Azure, Git" /> |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=900&pause=200&color=2DA44E&multiline=true&repeat=false&center=false&vCenter=false&width=640&height=190&lines=%24%20pip%20install%20khushi-skills;%E2%9C%94%20languages%C2%A0%C2%A0%C2%A0Python%2C%20JavaScript%2C%20TypeScript;%E2%9C%94%20backend%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0Django%2C%20Flask%2C%20FastAPI%2C%20Node.js%2C%20Express;%E2%9C%94%20frontend%C2%A0%C2%A0%C2%A0%C2%A0React%2C%20Redux%2C%20Next.js;%E2%9C%94%20databases%C2%A0%C2%A0%C2%A0PostgreSQL%2C%20MySQL%2C%20MongoDB;%E2%9C%94%20cloud%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0AWS%2C%20Azure%2C%20Git;Successfully%20installed%20khushi-skills%20%F0%9F%8E%89" width="640" alt="Installed skills: Python, JavaScript, TypeScript, Django, Flask, FastAPI, Node.js, Express, React, Redux, Next.js, PostgreSQL, MySQL, MongoDB, AWS, Azure, Git" />
 
-### Certifications
+### `$ ls certificates/`
 
 | Certification | Issued by | Date |
 |:--|:--|:--|
@@ -47,9 +42,23 @@
 | [Odoo 18 Functional](https://media.licdn.com/dms/image/v2/D4D2DAQFRhkDRnWQrlQ/profile-treasury-document-images_1920/B4DZ6ITtaXJcAo-/1/1780403329808?e=1798070400&v=beta&t=g8p6qkhtyoYkWxzuUcNECryGy4k8YWdpasv3eXt37uE) | Odoo | Feb 2026 |
 | [Odoo 17 Functional](https://media.licdn.com/dms/image/v2/D4D2DAQEvkvFOQQPNRQ/profile-treasury-document-images_1920/B4DZwEuBp3KIAw-/1/1769605701420?e=1798070400&v=beta&t=QI_CFd5O2T4N3_RaSb0hUEVH0p7VNSvsAL7jnWbqswk) | Odoo | Apr 2025 |
 
-### Elsewhere
+### `$ ls links/`
 
 [CodeChef](https://www.codechef.com/users/khushi1019)
+
+<details>
+<summary><code>$ sudo make chai</code> 👈 click to run</summary>
+
+```text
+[sudo] password for khushi: ********
+Boiling water........... done
+Adding ginger........... done
+Compiling chai.......... done
+
+☕ Permission granted. Now back to fixing that one bug.
+```
+
+</details>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=khushisavarn&label=Visitors&color=555555&style=flat" alt="Visitor count" />
